@@ -1,0 +1,280 @@
+.container{
+display: grid;
+grid-template-columns: 1fr 3fr 1fr;
+grid-template-rows: 1fr 2fr 1fr 2fr 2fr ;
+width: 100%;
+/* height: px; */
+/* border: 1px solid red;     */
+/* background-color: whitesmoke; */
+
+}
+
+.navbar{
+ grid-column: 2/3;
+ grid-row: 1/2;   
+ display: flex;
+}
+
+
+
+.anchor{
+  
+ padding-top: 30px;
+ padding-left: 110px;
+
+}
+.btnnav{
+    margin-top: 25px;
+    margin-left: 100px;
+}
+button{
+    width: 100px;
+height: 35px;
+background-color: blue;
+color: whitesmoke;
+border: none;
+}
+a{
+    color: black;
+    text-decoration: none;
+}
+/* ---------------------------------------------------------------------------- */
+
+.main{
+    grid-column: 2/3;
+    grid-row: 2/3;
+}
+
+.mainh3{
+    display:inline ;
+}
+.mainh4{
+    display:inline ;
+    color: blue;
+    display: inline;    
+
+}
+.mainp{
+    display: inline;
+}
+.mainimg{
+    width: 395px;
+    height: 220px;
+    position: relative;
+    top:-50%;
+    margin-left: 50%;
+    display: inline-block;
+    
+}
+.poster1{
+    background-position: cover;
+    background-repeat: no-repeat;
+    
+
+}
+.mainbtn{
+    /* position: absolute;
+    top: 45%; */
+margin-top: -18%;
+}
+/* -------------------------------------------------------------------------------------- */
+
+.main2{
+    grid-column: 2/3;
+    grid-row: 3/4;
+    margin-top: 50px;
+}
+.main2h{
+    display: inline;
+    padding-left: 140px;
+}
+
+.main2h2{
+    display: inline;
+
+}
+
+.main2h3{
+    color: blue;
+    display: inline;
+    
+}
+.main2h4{
+    display: inline;
+}
+.mainimg5{
+    padding-left: 80px;
+    min-width: 600px;
+    height: 50px;
+    padding-top: 20px;
+    
+}
+/* .netflix {
+    height: 50px;
+    width: 130px;
+    margin-left: 30px;
+border-radius: 10%;
+
+}
+.spotify{
+    height: 50px;
+    width: 130px;
+    margin-left: 30px;
+border-radius: 10%;
+
+
+}
+.microsoft{
+    height: 50px;
+    width: 130px;
+    margin-left: 30px;
+border-radius: 10%;
+
+}
+.amazon{
+    height: 50px;
+    width: 130px;
+    margin-left: 30px;
+border-radius: 10%;}
+
+}
+.facebook{
+    width: 80px;
+    height: 30px;
+border-radius: 10%;
+
+}    */
+
+.facebook , .amazon , .microsoft , .netflix , .spotify{
+    display: inline;
+margin-left: 20px;
+
+}
+.facebook{
+    color: blue;
+    
+}
+.netflix{
+    color: red;
+}
+.spotify{
+    color: rgb(60, 202, 60);
+}
+.amazon{
+    color: orange;
+}
+.microsoft{
+    color: rgb(45, 119, 97)
+}
+/* ---------------------------------------------- */
+
+.main3{
+    grid-row: 4/5;
+    grid-column: 2/3;
+margin-top: 50px;
+}
+
+.Services{
+    color: rgb(214, 214, 9);
+    margin-left: 45%;
+}
+.main3h1{
+    margin-left: 40%;
+    
+}
+.boxes{
+    display: flex;
+    padding-top: 50px;
+    padding-left: 110px;
+}
+.box1 , .box2 , .box3{
+   margin-left: 20px ;
+}
+.SEO2{
+    width: 100px;
+    height: 50px;
+    border-radius: 20%;
+
+}
+.SEO1{
+  width: 100px;
+    height: 50px;
+    border-radius: 20%;
+}
+.SEO3{
+  width: 100px;
+    height:50px;
+    border-radius: 20%;
+}
+
+/* ---------------------------------------------------- */
+.footer{
+    grid-column:2/3 ;
+    grid-row: 5/6;
+    padding-top: 60px;
+display: flex;
+}
+.img-footer{
+    width: 100px;
+    height: 100px;
+    display: inline;
+    /* border: 1px solid red; */
+   
+}
+.team-work{
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.about{
+    color: rgb(192, 192, 6);
+    /* margin-left: 40%; */
+ display: inline;
+}
+.help{
+    display: inline;
+}
+.aboutus{
+    display: inline;
+    padding-left: 290px;
+}
+.button-footer{
+    padding-top: 200px;
+    
+}
+.left-slidebar{
+    grid-column: 1/2;
+}
+.right-slidebar{
+    grid-column: 3/4;
+}
+
+
+
+
+@media (max-width:500px) {
+
+    .container{
+   grid-template-columns: 3fr;
+    }
+    .left-slidebar{
+        display: none;
+    }
+    .right-slidebar{
+        display: none;
+    }
+
+}
+
+/* @media (min-width:577px){
+    .container{
+     
+    }
+    .left-slidebar{
+    
+
+    }
+    .right-slidebar{
+       
+    }
+} */
